@@ -1,14 +1,14 @@
 # Experiment status
 
-**Snapshot: 13 September 2026, 23:18 Asia/Dhaka. This page is not a live monitor.** Consult [repository progress](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/PROGRESS.md) and current run manifests for later changes.
+**Snapshot: 2026-09-13 21:54 UTC. This page is not a live monitor.** Consult [repository progress](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/PROGRESS.md) for later changes.
 
 | Work | Verified state at this snapshot |
 | --- | --- |
 | Detector training | Complete: 84 configurations, 126 independently checked evaluation cells |
 | RQ3 | Complete: 14 frozen model pilots with source/target explanations |
 | Extensions | Calibration, imbalance, domain shift and masking sensitivity complete |
-| Qwen full benchmark | Active process verified; 225 of 400 cases saved |
-| TinyLlama full benchmark | Queued after Qwen |
+| Qwen full benchmark | Complete: 400 unique cases and 80 paired explanations verified |
+| TinyLlama full benchmark | Started; sequential runner active |
 | SmolLM2 full benchmark | Queued after TinyLlama |
 | Finalization | Waiting for LLM runs; masking checks, matched summaries, figures, tests and Git publishing follow |
 | Thesis manuscript | Deferred until evidence and analysis are complete |
