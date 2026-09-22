@@ -11,6 +11,6 @@ This project compares detection and explanation behavior across NF-UNSW-NB15-v2 
 - [[Experiment Status]] — dated execution snapshot and remaining work.
 - [[Contributing]] — issues, pull requests and reproducibility.
 
-The repository Markdown is the authoritative, versioned evidence. This Wiki provides navigation and explanations; it is not a replacement for run manifests or numerical results. The thesis report remains unchanged until experiments and analysis finish.
+The repository Markdown is the authoritative, versioned evidence. This Wiki provides navigation and explanations; it is not a replacement for run manifests or numerical results. The revised 50-page thesis is now published from the completed evidence. See [[Thesis Report]] for the PDF, editable source and validation record.
 
 [Repository overview](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/README.md) · [Current progress](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/PROGRESS.md) · [Automated checks](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/actions)

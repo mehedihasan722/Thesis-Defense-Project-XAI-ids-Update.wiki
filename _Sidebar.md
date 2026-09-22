@@ -7,3 +7,5 @@
 - [[Metric Interpretation]]
 - [[Experiment Status]]
 - [[Contributing]]
+
+- [[Thesis Report]]
