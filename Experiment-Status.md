@@ -1,6 +1,6 @@
 # Experiment status
 
-**Snapshot: 2026-09-22. This page is not a live monitor.** Consult [repository progress](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/PROGRESS.md) for later changes.
+**Snapshot: 2026-09-24. This page is not a live monitor.** Consult [repository progress](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/PROGRESS.md) for later changes.
 
 | Work | Verified state at this snapshot |
 | --- | --- |
@@ -11,7 +11,7 @@
 | TinyLlama full benchmark | Complete: 400 unique cases and 80 paired explanations verified |
 | SmolLM2 full benchmark | Complete: 400 unique cases and 80 paired explanations; verified by finalizer |
 | Finalization | Complete: masking checks, summaries, 13 figures, 25 tests and Git publishing; commit 1497e1e |
-| Thesis manuscript | Revised 50-page PDF published in commit 52dc9cf; 20 tables, nine figures, 25 regression tests passed; see [[Thesis Report]] |
+| Thesis manuscript | Original-preserving 109-page PDF/DOCX published in commit 33c62c0; 41 Word tables, 41 figure captions, 42 references and 23 separate added plots; see [[Thesis Report]]. Original reference [28] and final editorial reconciliation remain for author review. |
 
 The user requested concurrent TinyLlama and SmolLM2 execution on 14 September. All three LLM runs and finalization completed successfully. Completion time is not promised: generation speed varies, and interrupted jobs resume checkpoints. A status file saying “running” is not sufficient alone; this snapshot also checked active processes and the case log.
 
