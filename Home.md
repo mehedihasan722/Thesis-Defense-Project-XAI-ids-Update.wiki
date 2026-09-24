@@ -14,3 +14,5 @@ This project compares detection and explanation behavior across NF-UNSW-NB15-v2 
 The repository Markdown is the authoritative, versioned evidence. This Wiki provides navigation and explanations; it is not a replacement for run manifests or numerical results. The current 109-page thesis preserves the original report and adds the completed study evidence; it supersedes the shortened 50-page draft. See [[Thesis Report]] for the PDF, editable source and validation record.
 
 [Repository overview](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/README.md) · [Current progress](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/PROGRESS.md) · [Automated checks](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/actions)
+
+- [[Thesis Website]] — interactive charts, exact-source scene and deployment status.
