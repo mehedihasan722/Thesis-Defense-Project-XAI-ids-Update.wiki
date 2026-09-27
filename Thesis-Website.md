@@ -1,6 +1,6 @@
 # Interactive thesis website
 
-Implemented in [repository commit 9f36d52](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/commit/9f36d52). Public Pages deployment is not enabled and awaits explicit approval, tracked in [issue #12](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/issues/12).
+Implemented in [repository commit 9f36d52](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/commit/9f36d52). Production is now live on [Vercel](https://thesis-xai-ids.vercel.app). The user authorized Vercel deployment on 2026-09-27; GitHub Pages is superseded.
 
 [Source and local run instructions](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/website/README.md) · [Production browser verification](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/website/verification/browser-checks.json) · [Exact ThreeUI source manifest](https://github.com/mehedihasan722/Thesis-Defense-Project-XAI-ids-Update/blob/main/website/threeui-source.json)
 
@@ -12,4 +12,4 @@ Production Edge testing passed for rendering, pointer response, pause/play, data
 
 To preview locally, follow the website README. The development server normally uses port 4173 and the built production preview uses port 4174. These local URLs are not public hosting.
 
-The automatic approval review blocked creation of a persistent public deployment workflow because that specific destination was not explicitly authorized. Website source is published to the already-authorized repository; public Pages hosting is a separate pending action.
+Vercel production passed all 19 browser checks on 2026-09-27. The Vercel project connects to the correct Thesis-Defense-Project-XAI-ids-Update repository.
